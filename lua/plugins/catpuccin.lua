@@ -60,12 +60,12 @@ return {
                     text = '#ffffff',
                     subtext1 = '#deddda',
                     subtext0 = '#c0bfbc',
-                    overlay2 = '#858585',
-                    overlay1 = '#858585', -- '#737373',
-                    overlay0 = '#858585', --   '#616161',
-                    surface2 = '#858585', --   '#4f4f4f',
+                    overlay2 = '#85a5a5',
+                    overlay1 = '#d585d5', -- '#737373',
+                    overlay0 = '#d5d585', --   '#616161',
+                    surface2 = '#85d585', --   '#4f4f4f',
                     surface1 = '#858585', --   '#3e3e3e',
-                    surface0 = '#858585', --   '#2e2e2e',
+                    surface0 = '#205070', --   '#2e2e2e',
                     base = '#1E1E1E',
                     mantle = '#1A1A1A',
                     crust = '#101010'
@@ -157,5 +157,3 @@ return {
         vim.cmd.colorscheme("catppuccin")
     end,
 }
-
-

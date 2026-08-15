@@ -2,13 +2,13 @@ return {
   "romus204/tree-sitter-manager.nvim",
   dependencies = {}, -- tree-sitter CLI must be installed system-wide
   config = function()
-    if vim.fn.executable("tree-sitter") == 0 then
-      vim.notify("Warning: tree-sitter CLI missing. Parsers may not work. Please install 'tree-sitter-cli'", vim.log.levels.WARN)
-      return
-    end
-    require("tree-sitter-manager").setup({
-        auto_install = true,
-    })
+      if vim.fn.executable("tree-sitter") == 0 then
+          vim.notify("Warning: tree-sitter CLI missing. Parsers may not work. Please install 'tree-sitter-cli'", vim.log.levels.WARN)
+          return
+      end
+      require("tree-sitter-manager").setup({
+          auto_install = true,
+      })
   end,
 }
 
