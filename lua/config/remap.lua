@@ -87,3 +87,11 @@ vim.keymap.set("n", "<leader>ws", "<cmd>split<CR>")
 vim.keymap.set("n", "{", "{zz")
 vim.keymap.set("n", "}", "}zz")
 vim.keymap.set("i", "1'", "<C-k>'!")
+
+-- vim.keymap.set("n", "<leader>tc", "<cmd>CodeCompanionChat Toggle<cr>", { desc = "AI Chat" })
+-- vim.keymap.set({ "n", "v" }, "<leader>ti", "<cmd>CodeCompanion<cr>", { desc = "AI Inline" })
+-- vim.keymap.set({ "n", "v" }, "<leader>ta", "<cmd>CodeCompanionActions<cr>", { desc = "AI Actions" })
+-- 
+-- vim.keymap.set("v", "<leader>te", "<cmd>CodeCompanion explain this code<cr>", { desc = "Explain Code" })
+-- vim.keymap.set("v", "<leader>tf", "<cmd>CodeCompanion fix the selected code<cr>", { desc = "Fix Code" })
+-- vim.keymap.set("v", "<leader>tl", "<cmd><Explain LSP diagnostics for the selectioncr>", { desc = "Explain LSP diagnostics" })

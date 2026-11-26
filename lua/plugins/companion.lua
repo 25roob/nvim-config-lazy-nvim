@@ -1,0 +1,25 @@
+return {}
+-- return {
+--     "olimorris/codecompanion.nvim",
+--     config = function()
+--         require("codecompanion").setup({
+--             adapters = {
+--                 http = {
+--                     ollama = function()
+--                         return require("codecompanion.adapters").extend("ollama", {
+--                             schema = {
+--                                 model = {
+--                                     default = "qwen2.5-coder:7b",
+--                                 },
+--                             },
+--                         })
+--                     end,
+--                 },
+--             },
+--             interactions = {
+--                 chat   = { adapter = "ollama" },
+--                 inline = { adapter = "ollama" },
+--             },
+--         })
+--     end,
+-- }
